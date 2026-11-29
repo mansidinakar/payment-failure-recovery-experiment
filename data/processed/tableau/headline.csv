@@ -1,0 +1,2 @@
+diff_pp,ci_low_pp,ci_high_pp,p_value,relative_lift_pct,extra_recoveries_per_1000,decision
+3.332765492365292,1.2721847868595246,5.393346197871058,0.0015325393259788544,7.4005566751110505,33.327654923652915,SHIP: primary interval above 0 and all guardrails pass
